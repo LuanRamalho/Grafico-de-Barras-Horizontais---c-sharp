@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\bin\Debug\net10.0-windows\Gráfico de Barras Horizontais.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\bin\Debug\net10.0-windows\Gráfico de Barras Horizontais.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\bin\Debug\net10.0-windows\Gráfico de Barras Horizontais.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\bin\Debug\net10.0-windows\Gráfico de Barras Horizontais.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\bin\Debug\net10.0-windows\Gráfico de Barras Horizontais.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\refint\Gráfico de Barras Horizontais.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\Gráfico de Barras Horizontais.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Barras Horizontais\obj\Debug\net10.0-windows\ref\Gráfico de Barras Horizontais.dll
